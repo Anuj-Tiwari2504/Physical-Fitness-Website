@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pooja Health Coach - Transform Your Health Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <img src="Images/n.png" alt="Pooja Health Coach" height="50">
+                    <span class="logo-text">Pooja Health Coach</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Pooja</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#testimonials">Success Stories</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                <h1 class="hero-title">Ready to Transform Your Health & Life?</h1>
+                <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">Join thousands who've achieved lasting weight loss, increased energy, and vibrant health with Pooja's proven holistic approach.</p>
+                <div class="benefits-list" data-aos="fade-up" data-aos-delay="400">
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="500"><i class="fas fa-check-circle"></i> Lose 10-20 lbs in 30 days naturally</div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="600"><i class="fas fa-check-circle"></i> Boost energy levels by 300%</div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="700"><i class="fas fa-check-circle"></i> Reverse chronic health issues</div>
+                    <div class="benefit-item" data-aos="zoom-in" data-aos-delay="800"><i class="fas fa-check-circle"></i> Build sustainable healthy habits</div>
+                </div>
+                <div class="cta-buttons" data-aos="fade-up" data-aos-delay="900">
+                    <button class="btn-primary pulse-btn" onclick="openModal()">
+                        <i class="fas fa-gift"></i> Get Your FREE Health Assessment
+                    </button>
+                    <p class="cta-note">Limited Time: Free 30-minute consultation (Value ₹2,500)</p>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+                <div class="hero-video">
+                    <video controls>
+                        <source src="Videos/pooja-intro.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-aos="fade-up" data-aos-duration="800">Meet Pooja Sharma - Your Health Transformation Expert</h2>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right" data-aos-duration="1000">
+                    <img src="Images/a.jpg" alt="Pooja Sharma Health Coach">
+                    <div class="stats-overlay">
+                        <div class="stat-item" data-aos="flip-up" data-aos-delay="200">
+                            <div class="stat-number counter" data-target="500">0</div>
+                            <div class="stat-label">Lives Transformed</div>
+                        </div>
+                        <div class="stat-item" data-aos="flip-up" data-aos-delay="400">
+                            <div class="stat-number counter" data-target="2000">0</div>
+                            <div class="stat-label">Pounds Lost</div>
+                        </div>
+                        <div class="stat-item" data-aos="flip-up" data-aos-delay="600">
+                            <div class="stat-number counter" data-target="98">0</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left" data-aos-duration="1000">
+                    <h3 data-aos="fade-up" data-aos-delay="200">From Struggling with Health Issues to Helping 500+ People Transform Their Lives</h3>
+                    <p data-aos="fade-up" data-aos-delay="300">Hi, I'm Pooja Sharma, and I know exactly how it feels to struggle with weight, low energy, and health issues that doctors can't seem to fix.</p>
+                    <p data-aos="fade-up" data-aos-delay="400">After my own 3-year journey of healing from chronic fatigue, hormonal imbalances, and weight gain, I discovered the power of holistic health coaching.</p>
+                    <div class="credentials-grid">
+                        <div class="credential" data-aos="zoom-in" data-aos-delay="500">
+                            <div class="credential-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h4>Certified Health Coach</h4>
+                            <p>Institute for Integrative Nutrition (IIN)</p>
+                        </div>
+                        <div class="credential" data-aos="zoom-in" data-aos-delay="600">
+                            <div class="credential-icon"><i class="fas fa-leaf"></i></div>
+                            <h4>Holistic Nutrition Expert</h4>
+                            <p>Specialized in gut health & hormones</p>
+                        </div>
+                        <div class="credential" data-aos="zoom-in" data-aos-delay="700">
+                            <div class="credential-icon"><i class="fas fa-dumbbell"></i></div>
+                            <h4>500+ Success Stories</h4>
+                            <p>Helped clients lose 2000+ lbs combined</p>
+                        </div>
+                        <div class="credential" data-aos="zoom-in" data-aos-delay="800">
+                            <div class="credential-icon"><i class="fas fa-star"></i></div>
+                            <h4>5-Star Rated Coach</h4>
+                            <p>98% client satisfaction rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Will You Reveal Section -->
+    <section id="programs" class="reveal-section">
+        <div class="container">
+            <h2 data-aos="fade-up" data-aos-duration="800">What are you going to Reveal?</h2>
+            <div class="reveal-grid">
+                <div class="reveal-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image-wrapper">
+                        <img src="Images/e.png" alt="Health Secrets Revealed">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="reveal-content">
+                        <h3>Hidden Health Blockers</h3>
+                        <p>Discover the 5 common foods that are secretly sabotaging your weight loss efforts and keeping you tired all day.</p>
+                        <div class="reveal-highlight">🔍 Uncover Your Hidden Obstacles</div>
+                    </div>
+                </div>
+                <div class="reveal-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image-wrapper">
+                        <img src="Images/f.png" alt="Transformation Secrets">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="reveal-content">
+                        <h3>Rapid Transformation Method</h3>
+                        <p>Learn the exact 3-step system that helped 500+ clients lose 10-30 lbs in just 30 days without starving or extreme workouts.</p>
+                        <div class="reveal-highlight">⚡ Fast-Track Your Results</div>
+                    </div>
+                </div>
+                <div class="reveal-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-image-wrapper">
+                        <img src="Images/g.png" alt="Hormone Balance Secrets">
+                        <div class="card-overlay"></div>
+                    </div>
+                    <div class="reveal-content">
+                        <h3>Hormone Reset Blueprint</h3>
+                        <p>Reveal the natural hormone balancing techniques that reverse PCOS, thyroid issues, and diabetes without medications.</p>
+                        <div class="reveal-highlight">🌟 Balance Your Hormones Naturally</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section class="method">
+        <div class="container">
+            <h2>The Pooja Method: 4-Step Transformation System</h2>
+            <div class="method-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-search"></i> Assess</h3>
+                        <p>Complete health assessment to identify root causes of your health issues</p>
+                        <img src="Images/step-1.jpg" alt="Health Assessment">
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-utensils"></i> Nourish</h3>
+                        <p>Personalized meal plans that heal your body from the inside out</p>
+                        <img src="Images/step-2.jpg" alt="Nutrition Plan">
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-heartbeat"></i> Activate</h3>
+                        <p>Gentle movement and lifestyle changes that boost your metabolism</p>
+                        <img src="Images/step-3.jpg" alt="Exercise Plan">
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3><i class="fas fa-chart-line"></i> Transform</h3>
+                        <p>Ongoing support and accountability to maintain your results forever</p>
+                        <img src="Images/step-4.jpg" alt="Transformation">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <section id="testimonials" class="target-audience">
+        <div class="container">
+            <h2 data-aos="fade-up" data-aos-duration="800">This Session is Ideal For</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">Discover if our health transformation program is perfect for your lifestyle</p>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="card-image">
+                        <img src="Images/b.png" alt="Working Professional">
+                        <div class="card-overlay">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Professionals</h3>
+                        <p>Improve health for office success and better work-life balance</p>
+                    </div>
+                </div>
+                
+                <div class="audience-card">
+                    <div class="card-image">
+                        <img src="Images/c.png" alt="Entrepreneur">
+                        <div class="card-overlay">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Entrepreneurs</h3>
+                        <p>Peak health for sustained business growth and energy</p>
+                    </div>
+                </div>
+                
+                <div class="audience-card">
+                    <div class="card-image">
+                        <img src="Images/d.png" alt="Housewife">
+                        <div class="card-overlay">
+                            <i class="fas fa-home"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Housewives</h3>
+                        <p>Permanent weight loss and family wellness solutions</p>
+                    </div>
+                </div>
+                
+                <div class="audience-card">
+                    <div class="card-image">
+                        <img src="Images/l.webp" alt="Student">
+                        <div class="card-overlay">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Students</h3>
+                        <p>Better focus and mental clarity for academic success</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Testimonials -->
+            <div class="video-testimonials">
+                <h3>Watch Real Transformation Stories</h3>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <video controls poster="Images/priya-video-poster.jpg">
+                            <source src="Videos/priya-testimonial.mp4" type="video/mp4">
+                        </video>
+                        <p>Priya's PCOS Reversal Journey</p>
+                    </div>
+                    <div class="video-item">
+                        <video controls poster="Images/rahul-video-poster.jpg">
+                            <source src="Videos/rahul-testimonial.mp4" type="video/mp4">
+                        </video>
+                        <p>Rahul's Diabetes Transformation</p>
+                    </div>
+                    <div class="video-item">
+                        <video controls poster="Images/sneha-video-poster.jpg">
+                            <source src="Videos/sneha-testimonial.mp4" type="video/mp4">
+                        </video>
+                        <p>Sneha's Weight Loss Success</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery -->
+    <section class="before-after">
+        <div class="container">
+            <h2>Amazing Transformations</h2>
+            <div class="transformation-slider">
+                <div class="slider-container">
+                    <div class="slider-track" id="transformationTrack">
+                        <div class="transformation-slide active">
+                            <img src="Images/h.webp" alt="Anita's Transformation">
+                            <div class="transformation-info">
+                                <h4>Anita - Lost 22 lbs</h4>
+                                <p>"Transformed in 60 days"</p>
+                                <div class="transformation-stats">
+                                    <span class="stat">22 lbs lost</span>
+                                    <span class="stat">60 days</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transformation-slide">
+                            <img src="Images/i.webp" alt="Vikram's Transformation">
+                            <div class="transformation-info">
+                                <h4>Vikram - Lost 30 lbs</h4>
+                                <p>"Reversed pre-diabetes"</p>
+                                <div class="transformation-stats">
+                                    <span class="stat">30 lbs lost</span>
+                                    <span class="stat">Pre-diabetes reversed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transformation-slide">
+                            <img src="Images/j.webp" alt="Meera's Transformation">
+                            <div class="transformation-info">
+                                <h4>Meera - Lost 15 lbs</h4>
+                                <p>"Energy levels doubled"</p>
+                                <div class="transformation-stats">
+                                    <span class="stat">15 lbs lost</span>
+                                    <span class="stat">Energy doubled</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="transformation-slide">
+                            <img src="Images/k.webp" alt="Arjun's Transformation">
+                            <div class="transformation-info">
+                                <h4>Arjun - Lost 28 lbs</h4>
+                                <p>"Confidence restored"</p>
+                                <div class="transformation-stats">
+                                    <span class="stat">28 lbs lost</span>
+                                    <span class="stat">Confidence restored</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="slider-dots">
+                    <span class="dot active" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>How quickly will I see results?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Most clients see significant changes within the first 7-10 days, including increased energy, better sleep, and initial weight loss. Major transformations typically occur within 30-60 days.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Do I need to follow a strict diet?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No! My approach focuses on nourishing your body with foods you enjoy. We make gradual, sustainable changes that become a natural part of your lifestyle.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>What if I have medical conditions?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>I work with clients who have various health conditions including diabetes, PCOS, thyroid issues, and more. All recommendations are made in consultation with your healthcare provider.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h4>Is there a money-back guarantee?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! I offer a 100% money-back guarantee if you don't see results within 30 days of following the program as directed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-us">
+        <div class="container">
+            <div class="contact-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for health consultations and program inquiries</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-left">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>32A, Knowledge Park I, Greater Noida, Uttar Pradesh 201310, India</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@poojahealthcoach.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.2233913121413!2d77.50041500000001!3d28.4679440!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cea77c04b23cb%3A0xe5b6deb316431543!2sGlobal%20Institute%20of%20Information%20Technology!5e0!3m2!1sen!2sin!4v1642678901234!5m2!1sen!2sin" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <!-- width="100%" 
+                            height="250" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe> -->
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pooja Health Coach</h3>
+                    <p>Empowering minds, shaping futures through excellence in health transformation and holistic wellness innovation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="#testimonials">Success Stories</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Health Programs</h4>
+                    <ul>
+                        <li><a href="#">Weight Loss Transformation</a></li>
+                        <li><a href="#">Hormone Balance Therapy</a></li>
+                        <li><a href="#">Diabetes Reversal Program</a></li>
+                        <li><a href="#">Gut Health Healing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-details">
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-envelope"></i> info@poojahealthcoach.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Greater Noida, UP, India</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Pooja Health Coach. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="consultationModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-header">
+                <h2>🎉 Get Your FREE Health Assessment</h2>
+                <p class="modal-subtitle">Discover exactly what's keeping you from your health goals<br><strong>Worth ₹2,500 - Completely FREE Today!</strong></p>
+                <div class="modal-benefits">
+                    <div><i class="fas fa-check-circle"></i> Personalized Health Roadmap</div>
+                    <div><i class="fas fa-check-circle"></i> Identify Hidden Health Blockers</div>
+                    <div><i class="fas fa-check-circle"></i> Custom Nutrition Plan</div>
+                </div>
+            </div>
+            <form id="consultationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="fullName" placeholder=" " required>
+                        <label for="fullName">Your Full Name *</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">Email Address *</label>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder=" " required>
+                        <label for="phone">WhatsApp Number *</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="age" required>
+                            <option value="">Select Your Age Group</option>
+                            <option value="18-25">18-25 years</option>
+                            <option value="26-35">26-35 years</option>
+                            <option value="36-45">36-45 years</option>
+                            <option value="46-55">46-55 years</option>
+                            <option value="55+">55+ years</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <select id="healthGoal" required>
+                        <option value="">What's Your Primary Health Goal? *</option>
+                        <option value="weight-loss">🎯 Lose Weight Naturally (10-30 lbs)</option>
+                        <option value="energy-boost">⚡ Boost Energy & Reduce Fatigue</option>
+                        <option value="hormonal-balance">🌸 Balance Hormones (PCOS/Thyroid)</option>
+                        <option value="digestive-health">🌱 Improve Digestion & Gut Health</option>
+                        <option value="diabetes-control">🍎 Manage Diabetes & Blood Sugar</option>
+                        <option value="overall-wellness">🌟 Overall Health & Wellness</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <select id="weightGoal" required>
+                        <option value="">How much weight do you want to lose? *</option>
+                        <option value="5-10kg">5-10 kg (11-22 lbs)</option>
+                        <option value="10-20kg">10-20 kg (22-44 lbs)</option>
+                        <option value="20-30kg">20-30 kg (44-66 lbs)</option>
+                        <option value="30kg+">30+ kg (66+ lbs)</option>
+                        <option value="maintain">Just want to maintain current weight</option>
+                        <option value="gain">Want to gain healthy weight</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <textarea id="challenge" placeholder="Tell me about your biggest health challenge right now... (e.g., can't lose weight despite trying, low energy, digestive issues, etc.)" rows="4" required></textarea>
+                </div>
+                
+                <div class="form-guarantee">
+                    <p><i class="fas fa-shield-alt"></i> Your information is 100% secure and will never be shared with anyone.</p>
+                </div>
+                
+                <button type="submit" class="btn-primary">
+                    <i class="fas fa-gift"></i> Get My FREE Health Assessment Now
+                </button>
+                
+                <div class="form-note">
+                    <p><strong>What happens next?</strong></p>
+                    <p>✓ I'll personally review your information within 2 hours<br>
+                    ✓ You'll receive a custom health roadmap via email<br>
+                    ✓ My team will call you within 24 hours to schedule your FREE consultation</p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Contact Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919876543210" class="call-btn">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

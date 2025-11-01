@@ -1,0 +1,56 @@
+REQUIRED IMAGES FOR POOJA HEALTH COACH WEBSITE
+==============================================
+
+Please add the following images to the Images folder:
+
+LOGO & BRANDING:
+- logo.png (Pooja Health Coach logo - transparent background)
+
+HERO SECTION:
+- pooja-hero.jpg (Pooja's professional photo for hero section)
+- video-poster.jpg (Poster image for intro video)
+
+ABOUT SECTION:
+- pooja-about.jpg (Pooja's photo for about section)
+
+PROGRAMS:
+- 30-day-reset.jpg (30-Day Health Reset program image)
+- weight-loss.jpg (Weight Loss Mastery program image)  
+- gut-health.jpg (Gut Health Healing program image)
+
+METHOD STEPS:
+- step-1.jpg (Health Assessment image)
+- step-2.jpg (Nutrition Plan image)
+- step-3.jpg (Exercise Plan image)
+- step-4.jpg (Transformation image)
+
+TESTIMONIALS:
+- priya-before-after.jpg (Priya's transformation photo)
+- rahul-transformation.jpg (Rahul's transformation photo)
+- sneha-success.jpg (Sneha's transformation photo)
+
+VIDEO TESTIMONIALS POSTERS:
+- priya-video-poster.jpg
+- rahul-video-poster.jpg  
+- sneha-video-poster.jpg
+
+TRANSFORMATIONS GALLERY:
+- transformation-1.jpg (Anita's transformation)
+- transformation-2.jpg (Vikram's transformation)
+- transformation-3.jpg (Meera's transformation)
+- transformation-4.jpg (Arjun's transformation)
+
+RECOMMENDED IMAGE SIZES:
+- Logo: 200x60px (PNG with transparent background)
+- Hero images: 800x600px
+- Program images: 600x400px
+- Testimonial images: 500x600px
+- Transformation gallery: 400x500px
+- Video posters: 640x360px
+
+IMAGE GUIDELINES:
+- Use high-quality, professional photos
+- Ensure good lighting and clear visibility
+- Before/after photos should show clear transformations
+- All images should be optimized for web (under 500KB each)
+- Use JPG for photos, PNG for logos with transparency
